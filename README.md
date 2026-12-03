@@ -16,4 +16,4 @@
 
 [freeCodeCamp - Python](https://github.com/ethanlabs101/ethanlabs101-certifications/blob/main/freecodecamp-python.md)
 
-[portswigger - SQL Injection]()
+[portswigger - SQL Injection](https://github.com/ethanlabs101/ethanlabs101-certifications)
